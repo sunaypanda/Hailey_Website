@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+
+:root {
+  /* Hailey's Personal Brand - Clean, Caring, Dazzling */
+
+  /* Primary: Soft, Trustworthy Blue-Teal */
+  --primary: #4A90E2;
+  /* Secondary: Very light, airy background */
+  --bg-body: #FDFDFD;
+  --bg-section: #F4F7F9;
+
+  /* Accent: Warm, caring touch (Soft Peach/Pink) */
+  --accent: #FF9B9B;
+  /* Dazzle: Subtle Gold/Yellow */
+  --dazzle: #FFD166;
+
+  /* Text: Clean, high contrast but not harsh black */
+  --text-main: #2D3748;
+  --text-muted: #718096;
+
+  /* UI Elements */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 50px;
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.08);
+  /* Soft, blurred shadow */
+
+  font-family: 'DM Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 0 1rem 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+}
+
+p {
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.container {
+  max-width: 1100px;
+  /* Slightly tighter for better readability */
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Utilities */
+.text-center {
+  text-align: center;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Subtle Dazzle Animation */
+@keyframes sparkle-fade {
+
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.sparkle {
+  display: inline-block;
+  color: var(--dazzle);
+  animation: sparkle-fade 2s infinite ease-in-out;
+}

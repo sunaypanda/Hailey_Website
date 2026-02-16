@@ -1,0 +1,92 @@
+/* Background Decorations */
+.bg-decor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+    opacity: 1;
+}
+
+.decor-item {
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.3;
+    animation: float-decor 6s ease-in-out infinite;
+    user-select: none;
+}
+
+.decor-heart {
+    color: var(--accent);
+    /* Caring pink */
+    opacity: 0.2;
+}
+
+.decor-sparkle {
+    color: var(--dazzle);
+    opacity: 0.4;
+}
+
+.decor-pulse {
+    color: var(--primary);
+    opacity: 0.1;
+}
+
+/* Specific Positions for scattering */
+.pos-1 {
+    top: 15%;
+    left: 5%;
+    font-size: 3rem;
+    animation-delay: 0s;
+}
+
+.pos-2 {
+    top: 25%;
+    right: 10%;
+    font-size: 2rem;
+    animation-delay: 1s;
+}
+
+.pos-3 {
+    top: 60%;
+    left: 15%;
+    font-size: 4rem;
+    animation-delay: 2s;
+}
+
+.pos-4 {
+    top: 80%;
+    right: 5%;
+    font-size: 2.5rem;
+    animation-delay: 3s;
+}
+
+.pos-5 {
+    top: 40%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--bg-section);
+    animation-duration: 10s;
+}
+
+/* pos-5 is just a generic circle */
+
+/* Animations */
+@keyframes float-decor {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(10deg);
+    }
+}
+
+/* Hover effects on sections to reveal cute stuff? Maybe not needed */

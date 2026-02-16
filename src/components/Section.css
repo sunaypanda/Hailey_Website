@@ -1,0 +1,378 @@
+/* Clean Modern Style with DM Sans */
+.section {
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.section-bg-light {
+    background-color: var(--bg-section);
+    border-radius: 64px;
+    margin: 32px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    letter-spacing: -0.04em;
+    margin-bottom: 16px;
+    position: relative;
+    display: inline-block;
+    color: var(--text-main);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 48px;
+    height: 4px;
+    background-color: var(--accent);
+    border-radius: var(--radius-pill);
+    box-shadow: 0 0 12px rgba(255, 155, 155, 0.4);
+}
+
+/* Flex Center Card Utilities */
+.card-center {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-center .icon-large {
+    font-size: 3.5rem;
+    margin-bottom: 24px;
+    line-height: 1;
+    display: inline-block;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+/* About Section Styles */
+.about-split {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+    flex-wrap: wrap;
+}
+
+.profile-img-container {
+    flex: 0 0 350px;
+    max-width: 100%;
+    border-radius: 40px;
+    /* Soft rounded rectangle */
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    border: 8px solid white;
+    transform: rotate(-2deg);
+    /* Playful tilt */
+    transition: transform 0.3s ease;
+}
+
+.profile-img-container:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.profile-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Badge Grid for About Section - Centered Icons */
+.badge-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    /* Default left alignment */
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.badge {
+    background: white;
+    padding: 12px 24px;
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-sm);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.badge:hover {
+    transform: scale(1.05);
+    border-color: var(--dazzle);
+    box-shadow: 0 4px 12px rgba(255, 209, 102, 0.2);
+}
+
+.badge-icon {
+    width: 24px;
+    height: 24px;
+    background: var(--bg-section);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+/* Experience Layout - Timeline */
+.experience-grid {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    padding-left: 50px;
+    /* Space for the line */
+}
+
+/* The vertical line */
+.experience-grid::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    /* Line position */
+    width: 3px;
+    background: var(--bg-section);
+    border-radius: 2px;
+}
+
+.job-card {
+    background: white;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    position: relative;
+    margin-bottom: 40px;
+    flex: none;
+    /* Reset flex */
+    max-width: none;
+}
+
+.job-card:hover {
+    transform: translateX(10px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary);
+}
+
+/* Remove gradient bar from previous design */
+.job-card::before {
+    display: none;
+}
+
+/* Timeline Dot */
+.job-card::after {
+    content: '';
+    position: absolute;
+    top: 32px;
+    /* Align with top padding */
+    left: -46px;
+    /* (50px padding - 20px line - dot radius) adjustment */
+    width: 20px;
+    height: 20px;
+    background: white;
+    border: 5px solid var(--primary);
+    border-radius: 50%;
+    z-index: 2;
+    transition: background 0.3s;
+}
+
+.job-card:hover::after {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.job-title h3 {
+    font-size: 1.4rem;
+    margin: 0;
+    color: var(--text-main);
+}
+
+.job-company {
+    font-weight: 600;
+    color: var(--primary);
+    font-size: 1rem;
+    margin: 0;
+}
+
+.job-date {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    background: var(--bg-section);
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    white-space: nowrap;
+}
+
+.job-description {
+    color: var(--text-main);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Contact Minimal - Card Style */
+.contact-minimal {
+    background: var(--primary);
+    color: white;
+    border-radius: 48px;
+    padding: 80px 40px;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 900px;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-minimal::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.contact-minimal h2 {
+    color: white;
+    margin-bottom: 16px;
+    font-size: 2.5rem;
+}
+
+.contact-minimal p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 48px;
+    flex-wrap: wrap;
+}
+
+.contact-link {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 16px 32px;
+    border-radius: var(--radius-pill);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    background: white;
+    color: var(--primary);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Icon style for contact links - simple text style */
+.contact-icon {
+    font-size: 1.2rem;
+    display: inline-block;
+    line-height: 1;
+}
+
+/* Mobile Tweaks */
+@media (max-width: 768px) {
+    .job-header {
+        flex-direction: column;
+    }
+
+    .about-split {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text .section-header {
+        text-align: center !important;
+    }
+
+    .badge-grid {
+        justify-content: center !important;
+    }
+
+    .contact-link {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Centered Flex Card Layout */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 32px;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    flex: 1 1 300px;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent);
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: var(--text-main);
+}
+
+.card p {
+    line-height: 1.6;
+    color: var(--text-muted);
+}
